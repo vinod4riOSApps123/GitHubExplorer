@@ -1,0 +1,74 @@
+# ==============================
+# Xcode
+# ==============================
+
+DerivedData/
+build/
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# ==============================
+# Swift Package Manager
+# ==============================
+
+.build/
+Packages/
+Package.resolved
+
+# ==============================
+# CocoaPods
+# ==============================
+
+Pods/
+Podfile.lock
+
+# ==============================
+# Carthage
+# ==============================
+
+Carthage/Build/
+
+# ==============================
+# Fastlane
+# ==============================
+
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# ==============================
+# Archives & Logs
+# ==============================
+
+*.log
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# ==============================
+# macOS
+# ==============================
+
+.DS_Store
+
+# ==============================
+# Environment / Secrets
+# ==============================
+
+.env
+*.env
+
+# ==============================
+# Firebase / Google
+# ==============================
+
+GoogleService-Info.plist
+
+# ==============================
+# Misc
+# ==============================
+
+*.swp
